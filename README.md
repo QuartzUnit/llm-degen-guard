@@ -1,5 +1,7 @@
 # llm-degen-guard
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > [한국어 문서](README.ko.md) · [llms.txt](llms.txt)
 
 Model-agnostic LLM output degeneration detector — 4-signal composite scoring in a single pass.
@@ -100,7 +102,7 @@ report.text_length        # input length
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) (MIT + No Claude)
 
 
 ---

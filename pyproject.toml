@@ -7,7 +7,8 @@ name = "llm-degen-guard"
 version = "0.1.1"
 description = "Model-agnostic LLM output degeneration detector — 4-signal composite scoring in a single pass"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.9"
 authors = [{ name = "QuartzUnit" }]
 keywords = [
@@ -21,7 +22,6 @@ keywords = [
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",

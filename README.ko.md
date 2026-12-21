@@ -1,5 +1,7 @@
 # llm-degen-guard
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > [English](README.md)
 
 모델 무관 LLM 출력 퇴화 탐지기 — 4-시그널 복합 점수를 단일 패스로 산출합니다.
@@ -96,4 +98,4 @@ report.text_length        # 입력 길이
 
 ## 라이선스
 
-MIT
+[MITNC-1.0](LICENSE) (MIT + No Claude)
